@@ -4,8 +4,6 @@
 
 namespace IconvertEmailMarketer\Core;
 
-use IlluminateAgnostic\Arr\Support\Arr;
-use IlluminateAgnostic\Str\Support\Str;
 use function array_map;
 use function array_merge;
 use function count;
@@ -231,8 +229,17 @@ class LodashBasic {
 		);
 	}
 
+	// same as Illuminate's Str::kebab()
 	static function kebabCase( $string ) {
-		return Str::kebab( $string );
+		if ( ctype_lower( $string ) ) {
+			return $string;
+		}
+
+		$string = preg_replace( '/\s+/u', '', ucwords( $string ) );
+
+		$string = preg_replace( '/(.)(?=[A-Z])/u', '$1-', $string );
+
+		return function_exists( 'mb_strtolower' ) ? mb_strtolower( $string, 'UTF-8' ) : strtolower( $string );
 	}
 
 

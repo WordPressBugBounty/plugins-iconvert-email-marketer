@@ -1,14 +1,14 @@
 === iConvert Email Marketer ===
 Contributors: ExtendThemes, iconvertpro
-Tags: email, gmail, sendgrid, newsletter, smtp, mailjet, brevo, getresponse
+Tags: email, gmail, sendgrid, newsletter, smtp
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.1
+Stable tag: 1.2.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
 
-🚀 **The complete email marketing toolkit built right into WordPress, featuring a familiar block builder, ready-made templates, and powerful automations.**
+🚀 The complete email marketing toolkit built into WordPress, with a familiar block builder, ready-made templates and powerful automations.
 
 == Description ==
 
@@ -88,6 +88,17 @@ Absolutely. Over half of modern email traffic happens on mobile platforms. Every
 📁 [GitHub Repository](https://github.com/extendthemes/iconvert-email-marketer-public)
 
 == Changelog ==
+= 1.2.2 =
+- Added support for WordPress 7.2
+- Added support for PHP 8.5
+- Security: sending settings are no longer readable by visitors through the REST API
+- Security: the GetResponse API key is now stored encrypted
+- Fixed: Contact Form 7 forms with checkboxes no longer stop the transactional email from being sent
+- Security: removed the remote notifications system. The plugin no longer fetches or shows notifications from a remote service; the scheduled fetch and the cached notifications are cleared once.
+
+= 1.2.1.1 =
+- Security fix: messages from the remote notification service are now filtered before they are displayed in the dashboard.
+
 = 1.2.0 =
 - Added support for WordPress 7.1
 - Minor bug fixes

@@ -1,8 +1,4 @@
 {
-	"require": {
-		"pragmarx/ia-arr": "^7.3.3",
-		"pragmarx/ia-str": "^7.3.1"
-	},
 	"require-dev": {
 		"squizlabs/php_codesniffer": "3.13.2",
 		"wp-coding-standards/wpcs": "~3.2.0",

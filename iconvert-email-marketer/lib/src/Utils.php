@@ -107,23 +107,6 @@ class Utils {
 	public static function isEmptyButCanBeZero( $value ) {
 		return empty( $value ) && ( $value !== 0 && $value !== '0' );
 	}
-	/**
-	 * Include mbstring polyfill.
-	 *
-	 */
-	public static function includeMbstringPolyfill() {
-
-		static $included = false;
-
-		if ( $included === true ) {
-			return;
-		}
-
-		require_once easy_wp_smtp()->plugin_path . '/vendor_prefixed/symfony/polyfill-mbstring/Mbstring.php';
-		require_once easy_wp_smtp()->plugin_path . '/vendor_prefixed/symfony/polyfill-mbstring/bootstrap.php';
-
-		$included = true;
-	}
 	public static function get_site_urls() {
 
 		$args = array(

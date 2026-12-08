@@ -7,7 +7,7 @@ namespace IconvertEmailMarketer\Countdown;
 
 
 use IconvertEmailMarketer\Core\Singleton;
-use IlluminateAgnostic\Str\Support\Arr;
+use IconvertEmailMarketer\Core\Arr;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;

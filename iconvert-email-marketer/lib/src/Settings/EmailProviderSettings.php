@@ -5,7 +5,7 @@ namespace IconvertEmailMarketer\Settings;
 use IconvertEmailMarketer\Core\Crypto;
 use IconvertEmailMarketer\Core\DataHelper;
 use IconvertEmailMarketer\Core\Singleton;
-use IlluminateAgnostic\Arr\Support\Arr;
+use IconvertEmailMarketer\Core\Arr;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -69,7 +69,7 @@ class EmailProviderSettings  extends DataHelper {
 			"$base_path.campaignMonitor.apiKey",
 			"$base_path.campaignMonitor.clientId",
 			"$base_path.send-in-blue.apiKey",
-			"$base_path.get-response.secretKey",
+			"$base_path.get-response.apiKey",
 		);
 	}
 	public static function encryptApiKeysAndAndPasswordsFromPostArray( $data ) {

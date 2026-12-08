@@ -52,6 +52,11 @@ class AdminPageApi {
 		}
 		$data = $response->get_data();
 
+		// the raw content is only in the response for context=edit
+		if ( empty( $data['content']['raw'] ) ) {
+			return $response;
+		}
+
 		$json = json_decode( $data['content']['raw'], true );
 
 		if ( ! $json ) {

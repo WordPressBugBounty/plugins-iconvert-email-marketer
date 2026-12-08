@@ -41,6 +41,13 @@ class ContactForm7Dispatcher extends BaseFormDispatcher {
 		$message    = '';
 
 		foreach ( $posted_data as $key => $value ) {
+			// checkboxes, radios and multi-selects are posted as arrays; is_email() on an array is a fatal TypeError on PHP 8
+			if ( is_array( $value ) ) {
+				$value = implode( ', ', array_filter( $value, 'is_scalar' ) );
+			}
+			if ( ! is_string( $value ) ) {
+				continue;
+			}
 			if ( is_email( $value ) ) {
 				$user_email = sanitize_email( $value );
 			}

@@ -4,8 +4,6 @@
 namespace IconvertEmailMarketer\Core;
 
 
-use IconvertEmailMarketer\Utils;
-
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -132,11 +130,6 @@ class Crypto {
 
 		if ( false === $decoded ) {
 			return $encrypted;
-		}
-
-		// Include polyfill if mbstring PHP extension is not enabled.
-		if ( ! function_exists( 'mb_strlen' ) || ! function_exists( 'mb_substr' ) ) {
-			Utils::includeMbstringPolyfill();
 		}
 
 		// phpcs:ignore PHPCompatibility.Constants.NewConstants.sodium_crypto_secretbox_noncebytesFound, PHPCompatibility.Constants.NewConstants.sodium_crypto_secretbox_macbytesFound

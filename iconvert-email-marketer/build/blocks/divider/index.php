@@ -5,7 +5,7 @@ namespace IconvertEmailMarketer\App\Core\Blocks;
 
 use IconvertEmailMarketer\App\Core\Blocks\BaseBlock;
 use IconvertEmailMarketer\App\Core\Blocks\BlockRegistry;
-use IlluminateAgnostic\Str\Support\Arr;
+use IconvertEmailMarketer\Core\Arr;
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }

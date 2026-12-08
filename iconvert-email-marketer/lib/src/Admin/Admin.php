@@ -3,6 +3,7 @@
 namespace IconvertEmailMarketer\Admin;
 
 
+use IconvertEmailMarketer\Api\SettingsDataRestController;
 use IconvertEmailMarketer\App\Core\Structure\EmailTemplatesRepository;
 use IconvertEmailMarketer\App\Core\Structure\EmailTemplateCategoryRepository;
 use IconvertEmailMarketer\App\Core\Structure\EmailTemplateCPT;
@@ -60,6 +61,7 @@ class Admin {
 			'exclude_from_search' => true,
 			'publicly_queryable'  => false,
 			'rest_base'           => Constants::$settingPostType,
+			'rest_controller_class' => SettingsDataRestController::class,
 			'capabilities'        => array(
 				'read'                   => 'edit_theme_options',
 				'create_posts'           => 'edit_theme_options',

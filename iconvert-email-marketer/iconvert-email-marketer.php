@@ -2,7 +2,7 @@
 /**
  * Plugin Name: iConvert Email Marketer
  * Description: The complete email marketing toolkit built right into WordPress, featuring a familiar block builder, ready-made templates, and powerful automations
- * Version: 1.2.1
+ * Version: 1.2.2
  * Author: ExtendThemes
  * Text Domain: iconvert-email-marketer
  * License: GPL-3.0+
@@ -54,8 +54,8 @@ use  IconvertEmailMarketer\App\Core\Admin\Application as AdminApplication;
 
 
 
-define( 'ICONVERTEM_VERSION', '1.2.1' );
-define( 'ICONVERTEM_BUILD_NUMBER', '57' );
+define( 'ICONVERTEM_VERSION', '1.2.2' );
+define( 'ICONVERTEM_BUILD_NUMBER', '65' );
 define( 'ICONVERTEM_PATH', plugin_dir_path( __FILE__ ) );
 define( 'ICONVERTEM_URL', plugin_dir_url( __FILE__ ) );
 define( 'ICONVERTEM_ENTRY_FILE', __FILE__ );

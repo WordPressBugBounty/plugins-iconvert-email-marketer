@@ -114,13 +114,13 @@ class ICDefaultCountdown {
 	 */
 	public function setTextData(
 		string $part,
-		string $label = null,
-		int $textSize = null,
-		int $textPositionX = null,
-		int $textPositionY = null,
-		int $labelSize = null,
-		int $labelPositionX = null,
-		int $labelPositionY = null
+		?string $label = null,
+		?int $textSize = null,
+		?int $textPositionX = null,
+		?int $textPositionY = null,
+		?int $labelSize = null,
+		?int $labelPositionX = null,
+		?int $labelPositionY = null
 	) {
 		if ( array_key_exists( $part, $this->textData ) ) {
 			$this->textData[ $part ]['label']          = $label ?? $this->textData[ $part ]['label'];

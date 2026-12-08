@@ -6,14 +6,6 @@ $vendorDir = dirname(dirname(__FILE__));
 $baseDir = dirname($vendorDir);
 
 return array(
-    'voku\\' => array($vendorDir . '/voku/portable-ascii/src/voku'),
-    'Symfony\\Polyfill\\Php80\\' => array($vendorDir . '/symfony/polyfill-php80'),
-    'Symfony\\Polyfill\\Mbstring\\' => array($vendorDir . '/symfony/polyfill-mbstring'),
-    'Symfony\\Component\\VarDumper\\' => array($vendorDir . '/symfony/var-dumper'),
-    'IlluminateAgnostic\\Str\\Tests\\' => array($vendorDir . '/pragmarx/ia-str/tests'),
-    'IlluminateAgnostic\\Str\\' => array($vendorDir . '/pragmarx/ia-str/src'),
-    'IlluminateAgnostic\\Arr\\Tests\\' => array($vendorDir . '/pragmarx/ia-arr/tests'),
-    'IlluminateAgnostic\\Arr\\' => array($vendorDir . '/pragmarx/ia-arr/src'),
     'IconvertEmailMarketer\\App\\' => array($baseDir . '/App'),
     'IconvertEmailMarketer\\' => array($baseDir . '/lib/src'),
 );

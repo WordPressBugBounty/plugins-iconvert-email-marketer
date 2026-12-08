@@ -24,7 +24,7 @@ class Bootstrap {
 
 		Activation::load();
 		Admin::load();
-		NotificationsManager::load();
+		NotificationsManager::clearLeftovers();
 		AssetsRegistry::load();
 		SvgFilter::load();
 		ApiBootstrap::load();
